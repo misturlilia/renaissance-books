@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Renaissance Books | Каталог</title>
+        <link rel="icon" type="image/png" href="icon.png">
+        <link rel="stylesheet" href="style.css">
+        <script src="scripts.js"></script>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul class="horizontal-menu">
+                    <li><img src="bookshop_icon.png" width="100px"></li>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="sale.html">Акції та новинки</a></li>
+                    <li><a href="blog.html">Блог</a></li>
+                    <li><a href="signin.html">Вхід</a></li>
+                    <li><a href="about.html">Про магазин</a></li>
+                    <li><a href="location.html">Локація</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </nav>
+
+            <nav>
+                <ul class="vertical-menu">
+                    <li><a href="#">Художня література</a>
+                        <ul class="submenu">
+                            <li><a href="#" onclick="showBooks('detectives')">Детективи</a></li>
+                            <li><a href="#" onclick="showBooks('horrors')">Жахи, триллери</a></li>
+                            <li><a href="#" onclick="showBooks('drama')">Драматургія</a></li>
+                            <li><a href="#" onclick="showBooks('action')">Бойовик</a></li>
+                            <li><a href="#" onclick="showBooks('advantures')">Пригоди</a></li>
+                            <li><a href="#" onclick="showBooks('fiction')">Фантастика</a></li>
+                            <li><a href="#" onclick="showBooks('fantasy')">Фентезі</a></li>
+                            <li><a href="#" onclick="showBooks('novels')">Романи та новели</a></li>
+                            <li><a href="#" onclick="showBooks('poetry')">Поезія</a></li>
+                            <li><a href="#" onclick="showBooks('comics')">Комікси</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Нехудожня література</a>
+                        <ul class="submenu">
+                            <li><a href="#" onclick="showBooks('logic')">Логіка</a></li>
+                            <li><a href="#" onclick="showBooks('biography')">Біографії та автобіографічні твори</a></li>
+                            <li><a href="#" onclick="showBooks('culture')">Культура та мистецтво</a></li>
+                            <li><a href="#" onclick="showBooks('health')">Здоров'я та краса</a></li>
+                            <li><a href="#" onclick="showBooks('selfdevelopment')">Саморозвиток</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Дитяча література</a>
+                        <ul class="submenu">
+                            <li><a href="#" onclick="showBooks('fairytales')">Казки</a></li>
+                            <li><a href="#" onclick="showBooks('teenLiterature')">Підліткова література</a></li>
+                            <li><a href="#" onclick="showBooks('booksToys')">Книги-іграшки</a></li>
+                            <li><a href="#" onclick="showBooks('colorings')">Розмальовки</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showBooks('presents')">Подарункові видання</a>
+                    </li>
+                    <li>
+                        <a href="#" onclick="showBooks('accessories')">Аксесуари для книжок</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="catalog-page">
+            <h2 class="section-title">Бестселери цього тижня!</h2>
+            <div id="books-container" class="books-container"></div>
+        </main>
+    </body>
+</html>
